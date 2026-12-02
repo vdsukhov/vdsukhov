@@ -2,6 +2,8 @@
 
 ## My name is Vladimir Sukhov 
 
+**Co-author and core maintainer of [fgsea](https://github.com/alserglab/fgsea)**: fast gene set enrichment analysis for R/Bioconductor (~650K downloads/year, 70+ dependent Bioconductor packages). I co-developed its multilevel P-value algorithm and built GESECA for single-cell and spatial data. I also contribute to [Seurat](https://github.com/satijalab/seurat).
+
 I'm passionate about exploring the intersections of mathematics, computer science, and bioinformatics.
 
 
